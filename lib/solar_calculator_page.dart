@@ -19,7 +19,7 @@ class _SolarCalculatorPageState extends State<SolarCalculatorPage> {
     if (consumoMes == null || consumoMes <= 0) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
-          content: Text('Por favor ingrese un consumo válido'),
+          content: Text('Por favor ingrese un consumo'),
           backgroundColor: Colors.red,
         ),
       );
